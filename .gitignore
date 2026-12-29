@@ -1,0 +1,12 @@
+# Build artifact — regenerated per release (AGENTS.md release gate step 3)
+custome-theme.zip
+
+# Debug/diagnostic captures — not source
+live-combined.css
+qoerr3.html
+*.log
+
+# OS cruft
+Thumbs.db
+Desktop.ini
+.DS_Store
