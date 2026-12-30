@@ -73,7 +73,7 @@ Event source of truth on live = **theme-native module `inc/tracking.php`** (PYS 
 3. Rebuild zip — do NOT use `Compress-Archive` (backslash paths → "missing style.css" on WP upload). Use:
    `python -c "import zipfile,os; z=zipfile.ZipFile('custome-theme.zip','w',zipfile.ZIP_DEFLATED); [z.write(os.path.join(r,f).replace(os.sep,'/'),os.path.join(r,f).replace(os.sep,'/')) for r,_,fs in os.walk('mironebd') for f in fs]; z.close()"`
    Confirm file count grew only by files you added.
-4. Local staging: copy `mironebd/*` → `C:\Users\ABC\Local Sites\mironebd-test\app\public\wp-content\themes\mironebd\`, then:
+4. Local staging: copy `mironebd/*` → `C:\Users\<you>\Local Sites\mironebd-test\app\public\wp-content\themes\mironebd\`, then:
    `/`, `/shop/`, `/?s=test` = 200; `/wp-admin/` = 302; no `Fatal`/`Parse` in homepage HTML; `debug.log` clean.
 5. Browser smoke (ask owner when auth needed): Quick Order <15-char → open form + prefilled + red banner; resubmit OK. Variable-product QO → variation lands in order. New Customizer controls render. `WooCommerce → Order Statuses` table loads.
 6. Live upload → auto-purge via LiteSpeed "Purge All On Upgrade"; manual Purge All only after FTP replace. Confirm Appearance → Themes shows new version.

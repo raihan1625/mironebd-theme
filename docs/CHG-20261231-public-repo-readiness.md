@@ -38,8 +38,10 @@ Verified clean before publication:
 - Pixel ID, GTM — `get_theme_mod()` reads.
 - No `.env`, `wp-config.php`, SQL dumps, backup or key files tracked.
 - No literal credential patterns (EAAB*, sk_live, AIza, ghp_, …).
-- No email addresses in tracked files.
-- Git history is a single baseline commit — nothing to scrub.
+- No email addresses in tracked files (commit metadata carries the
+  owner email — already public via the aegis repo's history).
+- Git history is two commits — scrubbed baseline + this packaging
+  commit; no pre-scrub contact values exist in any commit object.
 - `docs/` and `order-guard` mention `01777777777` — junk-test example,
   intentional, kept.
 

@@ -6,6 +6,14 @@ live-combined.css
 qoerr3.html
 *.log
 
+# Dumps / backups / env — never source
+*.sql
+*.bak
+.env*
+
+# Stray artifact from `2>nul` in Git Bash on Windows
+nul
+
 # OS cruft
 Thumbs.db
 Desktop.ini
